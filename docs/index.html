@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive exploration of sample means and the central limit theorem by Cynthia Haoyue Ji.">
+  <title>Stats Playground | Cynthia Haoyue Ji</title>
+  <link rel="stylesheet" href="playground.css">
+  <script defer src="playground.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="page-width masthead-inner">
+      <a class="profile-link" href="https://github.com/123abc1006-design">← Cynthia Haoyue Ji</a>
+    </div>
+  </header>
+
+  <main class="page-width">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Stats Playground</h1>
+      <p>How does averaging change a distribution? Move the slider to see the central limit theorem take shape.</p>
+    </section>
+
+    <section class="controls" aria-label="Simulation controls">
+      <div class="range-control">
+        <div class="range-label">
+          <label for="sample-size">Sample size</label>
+          <output for="sample-size" id="sample-size-value">12</output>
+        </div>
+        <input type="range" id="sample-size" min="1" max="64" value="12">
+        <div class="range-endpoints" aria-hidden="true"><span>1</span><span>64</span></div>
+      </div>
+      <label class="toggle"><input type="checkbox" id="normal-overlay" checked> Show normal approximation</label>
+      <button id="resample" type="button">Resample</button>
+    </section>
+
+    <div class="charts">
+      <section class="card" aria-labelledby="population-title">
+        <h2 id="population-title">Population</h2>
+        <p>Individual draws from an Exponential(1) distribution.</p>
+        <div class="chart" id="population-chart"></div>
+        <div class="legend"><span class="line-key"></span> Population density</div>
+      </section>
+      <section class="card" aria-labelledby="simulation-title">
+        <h2 id="simulation-title">Sample means</h2>
+        <p>Each run averages 3,000 independent samples of the selected size.</p>
+        <div class="chart" id="simulation-chart"></div>
+        <div class="legend">
+          <span><span class="bar-key"></span> Simulated means</span>
+          <span id="normal-key"><span class="line-key dashed-key"></span> Normal approximation</span>
+        </div>
+      </section>
+    </div>
+
+    <dl class="metrics" aria-live="polite">
+      <div><dt>Simulated mean</dt><dd id="mean">—</dd></div>
+      <div><dt>Simulated standard deviation</dt><dd id="spread">—</dd></div>
+      <div><dt>Theoretical standard deviation</dt><dd id="theoretical-spread">—</dd></div>
+    </dl>
+    <p id="tail-note" class="tail-note" hidden></p>
+
+    <section class="explanation">
+      <h2>What changes as the sample grows?</h2>
+      <p>The sample means stay centered near 1 and cluster more tightly. Their theoretical standard deviation is 1/√n, and the normal approximation improves as sample size grows.</p>
+    </section>
+    <noscript><p>The simulator requires JavaScript to draw and resample.</p></noscript>
+  </main>
+</body>
+</html>

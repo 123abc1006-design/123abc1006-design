@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 115" width="426" height="115" role="img" aria-labelledby="title">
+  <title id="title">CSC207 Course Notes, a fork of the UofT notes on Java and software design</title>
+  <rect x="1" y="1" width="424" height="113" rx="14" fill="#f5f3ff" stroke="#d4ccec"/>
+  <rect x="16" y="18" width="77" height="77" rx="13" fill="#ebe5fb"/>
+  <g fill="none" stroke="#6651a3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="37" y="36" width="37" height="42" rx="4"/>
+    <path d="M46 36v42m-13-33h9m-9 11h9m-9 11h9m12-20h13m-13 9h13m-13 9h8"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="111" y="43" fill="#172b4d" font-weight="700" font-size="21">CSC207 Course Notes</text>
+    <text x="111" y="66" fill="#405677" font-size="13">Java, Git, and software design</text>
+    <text x="111" y="88" fill="#59438d" font-weight="600" font-size="13">Fork of the UofT course notes</text>
+  </g>
+  <path d="M390 32h12m0 0v12m0-12-13 13" fill="none" stroke="#6651a3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

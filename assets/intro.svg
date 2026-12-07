@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-labelledby="title description">
   <title id="title">Cynthia Haoyue Ji — UofT Stats Specialist</title>
+  <desc id="description">Blue balls bounce through a Galton board and collect in a bell-shaped stack.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1">
       <stop stop-color="#f8fbff"/>
@@ -16,22 +17,14 @@
     .intro {
       animation: scroll-in 9s cubic-bezier(.35, .05, .25, 1) infinite;
     }
-    .pulse {
-      animation: draw-chart 9s ease-in-out infinite;
-      stroke-dasharray: 1;
-    }
     @keyframes scroll-in {
       0%, 74%, 100% { transform: translateY(0); opacity: 1; }
       85% { transform: translateY(-116px); opacity: 0; }
       86% { transform: translateY(116px); opacity: 0; }
     }
-    @keyframes draw-chart {
-      0%, 74%, 100% { stroke-dashoffset: 0; }
-      85% { stroke-dashoffset: -1; }
-      86% { stroke-dashoffset: 1; }
-    }
     @media (prefers-reduced-motion: reduce) {
-      .intro, .pulse { animation: none; }
+      .intro { animation: none; }
+      .falling-ball { display: none; }
     }
   </style>
 
@@ -50,16 +43,44 @@
       </g>
     </g>
 
-    <g fill="none" transform="translate(607 75)">
-      <path d="M0 0V115H220 M0 28H220 M0 57H220 M0 86H220 M44 0V115 M88 0V115 M132 0V115 M176 0V115" stroke="#c8d6ef"/>
-      <path d="M0 101 C31 101 53 94 76 70 C94 49 112 25 132 25 C156 25 172 73 199 86 C208 91 215 94 220 95" stroke="#bacbf0" stroke-width="2.5" stroke-linecap="round"/>
-      <path class="pulse" pathLength="1" d="M0 101 C31 101 53 94 76 70 C94 49 112 25 132 25 C156 25 172 73 199 86 C208 91 215 94 220 95" stroke="#557bd3" stroke-width="3" stroke-linecap="round"/>
-      <g fill="#557bd3" stroke="#f2f6ff" stroke-width="2">
-        <circle cx="44" cy="93" r="4.5"/>
-        <circle cx="88" cy="56" r="4.5"/>
-        <circle cx="132" cy="25" r="5"/>
-        <circle cx="176" cy="65" r="4.5"/>
-        <circle cx="220" cy="95" r="4.5"/>
+    <g transform="translate(595 53)">
+      <rect width="238" height="166" rx="14" fill="#eef3ff" fill-opacity=".8" stroke="#cbd8f0"/>
+      <path d="M109 13h20M119 13v8" fill="none" stroke="#9bb0d9" stroke-linecap="round"/>
+      <path d="M119 34h0 M107 49h0 M131 49h0 M95 64h0 M119 64h0 M143 64h0
+               M83 79h0 M107 79h0 M131 79h0 M155 79h0
+               M71 94h0 M95 94h0 M119 94h0 M143 94h0 M167 94h0
+               M59 109h0 M83 109h0 M107 109h0 M131 109h0 M155 109h0 M179 109h0"
+            fill="none" stroke="#94aadb" stroke-width="6" stroke-linecap="round"/>
+      <path d="M23 134v22h192v-22 M47 134v22 M71 134v22 M95 134v22 M119 127v29
+               M143 134v22 M167 134v22 M191 134v22"
+            fill="none" stroke="#b4c6e7" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#6a82cf">
+        <rect x="29" y="150" width="12" height="5" rx="2.5"/>
+        <rect x="53" y="144" width="12" height="11" rx="3"/>
+        <rect x="77" y="135" width="12" height="20" rx="3"/>
+        <rect x="101" y="121" width="12" height="34" rx="3" fill="#536bc1"/>
+        <rect x="125" y="125" width="12" height="30" rx="3" fill="#536bc1"/>
+        <rect x="149" y="135" width="12" height="20" rx="3"/>
+        <rect x="173" y="146" width="12" height="9" rx="3"/>
+        <rect x="197" y="151" width="12" height="4" rx="2"/>
+      </g>
+      <g fill="#3158be" stroke="#f3f6ff" stroke-width="1">
+        <circle class="falling-ball" r="4.5" opacity="0">
+          <animateMotion dur="3s" begin="0s" repeatCount="indefinite" path="M119 16 Q116 29 114 32 Q111 39 103 47 Q100 56 98 62 Q96 72 87 77 Q80 87 76 92 Q68 103 61 107 L59 142"/>
+          <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.82;.9;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+        </circle>
+        <circle class="falling-ball" r="4.5" opacity="0">
+          <animateMotion dur="3.4s" begin=".55s" repeatCount="indefinite" path="M119 16 Q124 27 124 32 Q132 40 135 47 Q140 55 148 62 Q150 70 151 77 Q151 84 147 92 Q153 102 159 107 L155 132"/>
+          <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.83;.92;1" dur="3.4s" begin=".55s" repeatCount="indefinite"/>
+        </circle>
+        <circle class="falling-ball" r="4" opacity="0">
+          <animateMotion dur="3.6s" begin="1.2s" repeatCount="indefinite" path="M119 16 Q115 29 115 32 Q110 41 111 47 Q115 55 123 62 Q129 70 127 77 Q124 88 115 92 Q109 103 111 107 L107 118"/>
+          <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.82;.92;1" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+        </circle>
+        <circle class="falling-ball" r="4.5" opacity="0">
+          <animateMotion dur="3.8s" begin="1.85s" repeatCount="indefinite" path="M119 16 Q123 28 123 32 Q125 41 127 47 Q124 56 123 62 Q127 70 135 77 Q140 84 139 92 Q138 102 135 107 L131 122"/>
+          <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.83;.91;1" dur="3.8s" begin="1.85s" repeatCount="indefinite"/>
+        </circle>
       </g>
     </g>
   </g>

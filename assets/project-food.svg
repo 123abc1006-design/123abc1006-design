@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 115" width="426" height="115" role="img" aria-labelledby="title">
+  <title id="title">Free Food Reporter, a CSC207 team project about campus food alerts</title>
+  <rect x="1" y="1" width="424" height="113" rx="14" fill="#f3f6ff" stroke="#c5d3ee"/>
+  <rect x="16" y="18" width="77" height="77" rx="13" fill="#e3ebfd"/>
+  <g fill="none" stroke="#4d67b2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 60h37c-2 11-9 18-18.5 18S38 71 36 60Zm8 20h21"/>
+    <path d="M49 53c-4-5 5-7 1-12m8 12c-4-5 5-7 1-12"/>
+    <path d="M73 37v10m-5-5h10"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="111" y="43" fill="#172b4d" font-weight="700" font-size="21">Free Food Reporter</text>
+    <text x="111" y="66" fill="#405677" font-size="13">Campus food alerts · CSC207 team project</text>
+    <text x="111" y="88" fill="#354b8a" font-weight="600" font-size="13">Notifications and tests</text>
+  </g>
+  <path d="M390 32h12m0 0v12m0-12-13 13" fill="none" stroke="#526bb5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
