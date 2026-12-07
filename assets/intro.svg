@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-labelledby="title">
+  <title id="title">Cynthia Haoyue Ji — UofT Stats Specialist</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#e9eefc"/>
+    </linearGradient>
+    <clipPath id="card">
+      <rect x="1" y="1" width="878" height="238" rx="20"/>
+    </clipPath>
+    <clipPath id="intro-window">
+      <rect x="42" y="68" width="545" height="124"/>
+    </clipPath>
+  </defs>
+  <style>
+    .intro {
+      animation: scroll-in 9s cubic-bezier(.35, .05, .25, 1) infinite;
+    }
+    .pulse {
+      animation: draw-chart 9s ease-in-out infinite;
+      stroke-dasharray: 1;
+    }
+    @keyframes scroll-in {
+      0%, 74%, 100% { transform: translateY(0); opacity: 1; }
+      85% { transform: translateY(-116px); opacity: 0; }
+      86% { transform: translateY(116px); opacity: 0; }
+    }
+    @keyframes draw-chart {
+      0%, 74%, 100% { stroke-dashoffset: 0; }
+      85% { stroke-dashoffset: -1; }
+      86% { stroke-dashoffset: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .intro, .pulse { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="880" height="240" fill="url(#background)"/>
+    <rect width="880" height="40" fill="#e6edfb"/>
+    <path d="M0 40H880" stroke="#c9d5ee"/>
+    <circle cx="23" cy="20" r="4.5" fill="#718bb9"/>
+    <circle cx="39" cy="20" r="4.5" fill="#9aafd4"/>
+    <circle cx="55" cy="20" r="4.5" fill="#b8c9e7"/>
+
+    <g clip-path="url(#intro-window)">
+      <g class="intro" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+        <text x="48" y="122" fill="#172b4d" font-size="47" font-weight="700">Cynthia Haoyue Ji</text>
+        <text x="50" y="163" fill="#365681" font-size="24" font-weight="500">UofT Stats Specialist</text>
+      </g>
+    </g>
+
+    <g fill="none" transform="translate(607 75)">
+      <path d="M0 0V115H220 M0 28H220 M0 57H220 M0 86H220 M44 0V115 M88 0V115 M132 0V115 M176 0V115" stroke="#c8d6ef"/>
+      <path d="M0 101 C31 101 53 94 76 70 C94 49 112 25 132 25 C156 25 172 73 199 86 C208 91 215 94 220 95" stroke="#bacbf0" stroke-width="2.5" stroke-linecap="round"/>
+      <path class="pulse" pathLength="1" d="M0 101 C31 101 53 94 76 70 C94 49 112 25 132 25 C156 25 172 73 199 86 C208 91 215 94 220 95" stroke="#557bd3" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#557bd3" stroke="#f2f6ff" stroke-width="2">
+        <circle cx="44" cy="93" r="4.5"/>
+        <circle cx="88" cy="56" r="4.5"/>
+        <circle cx="132" cy="25" r="5"/>
+        <circle cx="176" cy="65" r="4.5"/>
+        <circle cx="220" cy="95" r="4.5"/>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="878" height="238" rx="20" fill="none" stroke="#c1d1ed" stroke-width="2"/>
+</svg>
