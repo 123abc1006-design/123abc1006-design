@@ -67,7 +67,9 @@ def render(counts, target):
              fontsize=17, color="#172b4d", weight="bold")
     fig.text(0.095, 0.81, "2025 · Counts of records with positive delay, by weekday and hour",
              fontsize=9, color="#3e5271")
-    fig.text(0.095, 0.06, "Source  City of Toronto Open Data · TTC Subway Delay Data",
+    fig.text(0.095, 0.08, "Source  City of Toronto Open Data · TTC Subway Delay Data",
+             fontsize=8, color="#556583")
+    fig.text(0.095, 0.038, "Contains information licensed under the Open Government Licence – Toronto.",
              fontsize=8, color="#556583")
     fig.savefig(target, facecolor=fig.get_facecolor())
     plt.close(fig)

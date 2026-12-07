@@ -19,6 +19,8 @@
 
 Sunday from 8:00 to 8:59 a.m. had the most positive-delay records of any weekday–hour slot, with **133**. The heatmap counts 9,095 records across 2025. The counts are unadjusted for how many trains ran in each slot. [Analysis code](analysis/ttc_delay_heatmap.py) · [City of Toronto open data](https://open.toronto.ca/dataset/ttc-subway-delay-data/)
 
+Contains information licensed under the [Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/).
+
 ## Stats Playground
 
 [![Open the Stats Playground to adjust sample size and simulate the central limit theorem](assets/playground-preview.svg)](https://123abc1006-design.github.io/123abc1006-design/)
